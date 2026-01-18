@@ -1,0 +1,35 @@
+# FastAPI 核心依赖
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# 数据库和 ORM
+sqlmodel==0.0.14
+sqlalchemy==2.0.25
+
+# 认证和安全
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.1.2
+
+# 环境变量管理
+python-dotenv==1.0.0
+
+# 数据验证
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# 中文分词（用于全文搜索）
+jieba==0.42.1
+
+# Hugging Face 集成（云同步）
+huggingface-hub==0.20.3
+
+# 加密工具
+cryptography==42.0.0
+
+# 日期时间处理
+python-dateutil==2.8.2
+
+# HTTP 客户端
+httpx==0.26.0
